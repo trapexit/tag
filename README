@@ -20,8 +20,10 @@ Tagging from filepath.
 <originalyear> ::= <year>
                
 <remixer> ::= <string>
+<albumversion> ::= <string>
 
-<album> ::= [ <year> <alpha> "=" ] <albumtitle> [ "_[" <discsubtitle> "]" ] [ "_{" <originalyear> "}" ]
+
+<album> ::= [ <year> <alpha> "=" ] <albumtitle> [ "_[" <discsubtitle> "]" ] [ "_{" <originalyear> "}" ] [ "_<" <albumversion> ">" ]
 
 <tracknumber> ::= *<digit>
 
